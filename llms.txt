@@ -1,0 +1,14 @@
+# slab-pool
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [slab-pool](https://docs.rs/slab-pool): v?, 
+
+## Docs
+
+- [slab-pool site](https://slab-pool.wyattau.com/)
+- [Source](https://github.com/WyattAu/slab-pool)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
