@@ -1,10 +1,10 @@
 # slab-pool
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Lock-free slab object pool: tagged-pointer ABA protection, RAII guards, loom+miri verified. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [slab-pool](https://docs.rs/slab-pool): v?, 
+- [slab-pool](https://docs.rs/slab-pool): v0.1.1, Lock-free slab object pool: tagged-pointer ABA protection, RAII guards, loom+miri verified
 
 ## Docs
 
