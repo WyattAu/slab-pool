@@ -1,4 +1,37 @@
 
 # cargo-vet audits file
 
-[audits]
+[[audits.pin-project-lite]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.2.19"
+
+[[audits.serde]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.230"
+
+[[audits.serde_core]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.230"
+
+[[audits.serde_derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.230"
+
+[[audits.serde_json]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.0.157"
+
+[[audits.slab-pool]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "0.1.1"
+
+[[audits.tokio]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-run"
+version = "1.55.1"
