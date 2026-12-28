@@ -1,0 +1,13 @@
+# slab-pool
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [AGENTS.md](AGENTS.md)
+- [Cargo.toml](Cargo.toml)
+- [PATTERN_ADOPTION.md](PATTERN_ADOPTION.md)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [THREAT-MODEL.md](THREAT-MODEL.md)
+- [benches](benches/)
+- [fuzz](fuzz/)
+- [src](src/)
+- [tests](tests/)
